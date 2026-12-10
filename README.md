@@ -9,7 +9,9 @@ A study archive for revisiting working solutions and comparing approaches.
 
 ## LeetCode in numbers
 
-Confirm your public LeetCode profile in the extension’s Settings to add your solved-count card.
+[![LeetCode: 2 solved · 2 Easy · 0 Medium · 0 Hard](assets/leetcode-pusher-stats.svg)](https://leetcode.com/u/ovNIZE8L6Y/)
+
+[@ovNIZE8L6Y](https://leetcode.com/u/ovNIZE8L6Y/) · All-time LeetCode totals · Snapshot 2026-12-10
 
 ## Solution library
 
@@ -46,5 +48,5 @@ This section tracks the GitHub archive, not all LeetCode activity.
 
 <!-- lc-pusher-records:explorer eyJyb3dzIjpbeyJzbHVnIjoiY29uY2F0ZW5hdGlvbi1vZi1hcnJheSIsImZpbGVzIjpbeyJsYW5ndWFnZSI6IkphdmEiLCJwYXRoIjoiY29uY2F0ZW5hdGlvbi1vZi1hcnJheS9zb2x1dGlvbi5qYXZhIn1dLCJ0aXRsZSI6IkNvbmNhdGVuYXRpb24gb2YgQXJyYXkiLCJkaWZmaWN1bHR5IjoiRWFzeSJ9XX0= -->
 
-<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJjb25jYXRlbmF0aW9uLW9mLWFycmF5Ijp7InRpdGxlIjoiQ29uY2F0ZW5hdGlvbiBvZiBBcnJheSIsImRpZmZpY3VsdHkiOiJFYXN5In19LCJldmVudHMiOnsiMjIxMzc2OTUxMiI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJjb25jYXRlbmF0aW9uLW9mLWFycmF5IiwicGF0aCI6ImNvbmNhdGVuYXRpb24tb2YtYXJyYXkvc29sdXRpb24uamF2YSJ9fSwicHJvZmlsZSI6bnVsbH0= -->
+<!-- lc-pusher-records:dashboard eyJwcm9ibGVtcyI6eyJjb25jYXRlbmF0aW9uLW9mLWFycmF5Ijp7InRpdGxlIjoiQ29uY2F0ZW5hdGlvbiBvZiBBcnJheSIsImRpZmZpY3VsdHkiOiJFYXN5In19LCJldmVudHMiOnsiMjIxMzc2OTUxMiI6eyJkYXRlIjoiMjAyNi0xMi0xMCIsInNsdWciOiJjb25jYXRlbmF0aW9uLW9mLWFycmF5IiwicGF0aCI6ImNvbmNhdGVuYXRpb24tb2YtYXJyYXkvc29sdXRpb24uamF2YSJ9fSwicHJvZmlsZSI6eyJ1c2VybmFtZSI6Im92TklaRThMNlkiLCJhbGwiOjIsImVhc3kiOjIsIm1lZGl1bSI6MCwiaGFyZCI6MCwiZGF0ZSI6IjIwMjYtMTItMTAifX0= -->
 <!-- lc-pusher:dashboard:end -->
